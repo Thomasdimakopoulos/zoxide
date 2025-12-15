@@ -1,5 +1,4 @@
 ### Custom ###
-.vscode/
 
 ### Rust ###
 # Compiled files and executables
@@ -12,3 +11,5 @@ target_nix/
 
 ### Python ###
 .mypy_cache/
+config.bat
+node_modules
