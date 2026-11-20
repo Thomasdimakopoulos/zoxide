@@ -13,3 +13,4 @@ target_nix/
 .mypy_cache/
 config.bat
 node_modules
+.env
